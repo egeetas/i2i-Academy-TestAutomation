@@ -1,0 +1,21 @@
+services:
+  nginx:
+    image: nginx:1.29-alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+
+  jmeter:
+    image: alpine/jmeter:5.6.3
+    profiles: ["performance"]
+    depends_on:
+      - nginx
+    volumes:
+      - ./jmeter:/tests
+      - ./reports:/reports
+    command: >-
+      -n -t /tests/nginx-stress-test.jmx
+      -Jhost=nginx -Jport=80
+      -l /reports/results.jtl
+      -e -o /reports/html

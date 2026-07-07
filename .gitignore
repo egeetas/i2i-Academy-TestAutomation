@@ -1,0 +1,8 @@
+target/
+.m2/
+reports/
+.idea/
+.vscode/
+.DS_Store
+*.iml
+.docx
