@@ -49,7 +49,3 @@ Gerçek yük testinde `View Results Tree` kullanılmamalıdır; kaynak tüketimi
 ```bash
 docker compose down
 ```
-
-## 6. Teorik cevaplar — en son tamamlanacak
-
-UI Test Automation, kullanıcı arayüzündeki tekrarlanabilir senaryoların araçlarla otomatik doğrulanmasıdır ve regresyon hatalarını erken yakalayarak hızlı geri bildirim sağlar. Selenium WebDriver, tarayıcıya özgü sürücüler ve W3C WebDriver protokolü üzerinden gerçek kullanıcı etkileşimlerini programlı olarak gerçekleştirir. Locator'lar, sayfadaki alan ve düğme gibi elementleri ID, CSS Selector veya XPath kullanarak bulmayı sağlayan adresleme yöntemleridir; testin doğru elementle güvenilir biçimde çalışması için kritiktir.
